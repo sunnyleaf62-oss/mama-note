@@ -1,5 +1,5 @@
 {
-  "updated": "2026年11月26日",
+  "updated": "2026年12月5日",
   "_readme": "items の中に、出産準備リストの項目名をキーにして商品を追加します（項目名は同じ文字で）。rakuten=楽天のリンク、amazon=Amazonのリンク（どちらか片方だけでもOK）、img=楽天の画像リンクの画像アドレス（小さな商品画像になります）。使えるリンクは https から始まる rakuten.co.jp / r10.to / amazon.co.jp / amzn.to / amzn.asia / a.co / link.amazon のものです。リンクのない商品は表示されません。1項目に最大3つまで。rating=星の数、count=レビュー件数、ratingFrom=評価の出どころ（例：楽天）、comment=ひとこと、either=true を付けると「どちらか1つでOK」と表示されます。updated に評価を確認した時期（例：2026年10月）を入れると、ページに表示されます。",
   "_example": {
     "チャイルドシート": [
@@ -41,7 +41,7 @@
       {
         "name": "medela ピュアレーン 37g",
         "rating": 4.67,
-        "count": 1163,
+        "count": 1214,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/53bc93a0.f8d6dc1c.53bc93a1.b31b1f35/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmedela%2F101041390%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjEyOHgxMjgiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
         "img": "https://hbb.afl.rakuten.co.jp/hgb/53bc93a0.f8d6dc1c.53bc93a1.b31b1f35/?me_id=1398295&item_id=10000122&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmedela%2Fcabinet%2Fproducts%2F37g.jpg%3F_ex%3D128x128&s=128x128&t=pict",
@@ -117,8 +117,8 @@
     "ベビー用クッション": [
       {
         "name": "ROTOTObebe ロトトクッション 吐き戻し防止",
-        "rating": 4.49,
-        "count": 842,
+        "rating": 4.47,
+        "count": 474,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/54702f72.db8b4023.54702f76.c6cb83cd/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoyott-camp%2Frtt-quilt%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjEyOHgxMjgiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
         "img": "https://hbb.afl.rakuten.co.jp/hgb/54702f72.db8b4023.54702f76.c6cb83cd/?me_id=1421548&item_id=10000040&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsoyott-camp%2Fcabinet%2F10119150%2F10119215%2F12652353%2Frtt-quilt_2h5.jpg%3F_ex%3D128x128&s=128x128&t=pict",
@@ -151,7 +151,7 @@
       {
         "name": "タカラトミー　くまのプーさん 6wayメリー",
         "rating": 4.56,
-        "count": 1739,
+        "count": 1744,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/53dcc371.6f23254a.53dcc372.93e42bb1/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forange-baby%2F4904810380870%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjEyOHgxMjgiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
         "img": "https://hbb.afl.rakuten.co.jp/hgb/53dcc371.6f23254a.53dcc372.93e42bb1/?me_id=1201017&item_id=10019082&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Forange-baby%2Fcabinet%2F4904810935995x.jpg%3F_ex%3D128x128&s=128x128&t=pict",
@@ -170,8 +170,8 @@
       },
       {
         "name": "リッチェル　ひんやりしないおふろマット",
-        "rating": 4.63,
-        "count": 30,
+        "rating": 4.65,
+        "count": 31,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/582ae2cd.9403d1c4.582ae2ce.fd5bb33c/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomellbaby%2F8200301%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjEyOHgxMjgiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
         "img": "https://hbb.afl.rakuten.co.jp/hgb/582ae2cd.9403d1c4.582ae2ce.fd5bb33c/?me_id=1310699&item_id=10015431&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcomellbaby%2Fcabinet%2Fkamoshika5%2F8200301_k.jpg%3F_ex%3D128x128&s=128x128&t=pict",
@@ -325,8 +325,8 @@
     "抱き枕": [
       {
         "name": "AILE BEBE エールべべ4WAY 抱き枕",
-        "rating": 4.52,
-        "count": 73,
+        "rating": 4.43,
+        "count": 82,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/54449cef.b6a378bd.54449cf0.3380562a/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcarmate%2Fbb805%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjEyOHgxMjgiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
         "img": "https://hbb.afl.rakuten.co.jp/hgb/54449cef.b6a378bd.54449cf0.3380562a/?me_id=1224388&item_id=10019636&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcarmate%2Fcabinet%2Failebebe%2Fbb805-z022.jpg%3F_ex%3D128x128&s=128x128&t=pict",
@@ -400,7 +400,7 @@
       {
         "name": "Pearls 授乳口付き マキシワンピース",
         "rating": 4.58,
-        "count": 909,
+        "count": 916,
         "ratingFrom": "楽天",
         "rakuten": "https://hb.afl.rakuten.co.jp/hgc/14e4414a.24ecf1e4.14e4414b.56d12a00/_RTLink148506?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpearls-ar%2F21a-jop202b%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpearls-ar%2F21a-jop202b%2F",
         "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/pearls-ar/cabinet/01140186/04717908/10842768/imgrc0114124113.jpg?_ex=128x128"
